@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Manrope", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  --color-primary: #405f91;
+  --color-primary-dim: #335384;
+  --color-surface: #f7f9fb;
+  --color-surface-container-low: #f0f4f7;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-high: #e1e9ee;
+  --color-surface-container-highest: #d9e4ea;
+  --color-on-surface: #2a3439;
+  --color-on-surface-variant: #566166;
+  --color-outline: #717c82;
+  --color-outline-variant: #a9b4b9;
+  --color-primary-container: #d6e3ff;
+  --color-on-primary-container: #325284;
+  --color-tertiary-container: #dcd9fa;
+  --color-on-tertiary-container: #4d4c67;
+  --color-error: #9f403d;
+}
+
+.dark {
+  --color-primary: #adc6ff;
+  --color-primary-dim: #92adff;
+  --color-surface: #1a1c1e;
+  --color-surface-container-low: #1e2022;
+  --color-surface-container-lowest: #0f1113;
+  --color-surface-container-high: #2a2d30;
+  --color-surface-container-highest: #33373b;
+  --color-on-surface: #e2e2e6;
+  --color-on-surface-variant: #c4c6cf;
+  --color-outline: #8e9099;
+  --color-outline-variant: #44474e;
+  --color-primary-container: #254477;
+  --color-on-primary-container: #d6e3ff;
+  --color-tertiary-container: #44435e;
+  --color-on-tertiary-container: #dcd9fa;
+  --color-error: #ffb4ab;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-body;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline;
+  }
+}
+
+.glass-effect {
+  @apply backdrop-blur-xl bg-white/70;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
